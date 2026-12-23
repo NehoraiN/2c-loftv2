@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2C LOFT (מתחם טו סי) — Exclusive Event Loft & Heated Pool, Netanya</title>
+  <meta name="description" content="2C LOFT at Hakadar 30, Netanya. 380 sqm private event loft, 10x4m heated & covered pool, Turbosound NUQ audio, VIP lounge, zero noise limit." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    // Configure Tailwind theme tokens for the luxury industrial-chic loft aesthetic
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0A0A0C',
+            charcoal: '#121216',
+            concrete: '#1B1B21',
+            gold: '#D4AF37',
+            amberGlow: '#F59E0B',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --accent: #D4AF37;
+      --accent-2: #F59E0B;
+      --accent-rgb: 212, 175, 55;
+      --glow-color: rgba(212, 175, 55, 0.24);
+      --glow-secondary: rgba(245, 158, 11, 0.14);
+      --mood-overlay: rgba(24, 16, 6, 0.45);
+      --bg-base: #0A0A0C;
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: #F4F3EF;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    .concrete-bg {
+      background-image:
+        radial-gradient(circle at 20% 10%, var(--glow-color) 0%, transparent 45%),
+        radial-gradient(circle at 80% 30%, var(--glow-secondary) 0%, transparent 40%),
+        radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+      background-size: 100% 100%, 100% 100%, 24px 24px;
+      transition: background-image 0.6s ease, background-color 0.6s ease;
+    }
+
+    .accent-text { color: var(--accent); transition: color 0.45s ease; }
+    .accent-bg { background-color: var(--accent); transition: background-color 0.45s ease; }
+    .accent-border { border-color: rgba(var(--accent-rgb), 0.55); transition: border-color 0.45s ease; }
+    .accent-glow {
+      box-shadow: 0 0 30px rgba(var(--accent-rgb), 0.28), 0 0 60px rgba(var(--accent-rgb), 0.12);
+      transition: box-shadow 0.45s ease;
+    }
+
+    .glass {
+      background: rgba(18, 18, 22, 0.72);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .glass-card {
+      background: linear-gradient(145deg, rgba(26, 26, 32, 0.78), rgba(14, 14, 18, 0.88));
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: transform 0.25s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(var(--accent-rgb), 0.45);
+      box-shadow: 0 12px 36px -10px rgba(var(--accent-rgb), 0.22);
+    }
+
+    .mood-ambient-layer {
+      background:
+        radial-gradient(ellipse 65% 50% at 50% 0%, rgba(var(--accent-rgb), 0.24), transparent 70%),
+        linear-gradient(180deg, var(--mood-overlay) 0%, rgba(10, 10, 12, 0.92) 70%, #0A0A0C 100%);
+      transition: background 0.65s ease;
+    }
+
+    /* Range slider styling */
+    input[type="range"].loft-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: #27272F;
+      outline: none;
+      cursor: pointer;
+    }
+    input[type="range"].loft-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--accent);
+      cursor: pointer;
+      box-shadow: 0 0 14px rgba(var(--accent-rgb), 0.75);
+      border: 2px solid #0A0A0C;
+      transition: transform 0.15s ease;
+    }
+    input[type="range"].loft-slider::-webkit-slider-thumb:hover { transform: scale(1.12); }
+    input[type="range"].loft-slider::-moz-range-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--accent);
+      cursor: pointer;
+      border: 2px solid #0A0A0C;
+    }
+
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(var(--accent-rgb), 0.55); }
+      70% { box-shadow: 0 0 0 10px rgba(var(--accent-rgb), 0); }
+      100% { box-shadow: 0 0 0 0 rgba(var(--accent-rgb), 0); }
+    }
+    .zone-active {
+      background: rgba(var(--accent-rgb), 0.22) !important;
+      border-color: var(--accent) !important;
+      animation: pulseRing 2.2s infinite;
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .drawer-open { transform: translateX(0) !important; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in { animation: fadeIn 0.28s ease forwards; }
+  </style>
+</head>
+<body class="concrete-bg selection:bg-amber-500/30 selection:text-white">
+
+  <!-- Toast Notification Banner -->
+  <div id="toastBanner" role="status" aria-live="polite" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[70] pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div class="glass border accent-border rounded-2xl px-5 py-3 shadow-2xl flex items-center gap-2.5 text-xs sm:text-sm text-white">
+      <span class="w-2 h-2 rounded-full accent-bg shrink-0"></span>
+      <span id="toastText">Updated</span>
+    </div>
+  </div>
+
+  <!-- STICKY NAVBAR -->
+  <header class="fixed top-0 inset-x-0 z-50" id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-3 sm:pt-4">
+      <nav class="glass rounded-2xl px-4 sm:px-6 py-3 flex items-center justify-between shadow-2xl">
+        <a href="#hero" class="flex items-center gap-3 group">
+          <div class="w-9 h-9 rounded-xl flex items-center justify-center border accent-border bg-white/5 font-display font-extrabold text-sm tracking-tighter accent-text group-hover:scale-105 transition">
+            2C
+          </div>
+          <div>
+            <div class="font-display font-bold tracking-[0.18em] text-sm sm:text-base text-white leading-none">
+              2C LOFT <span class="font-sans font-normal text-xs text-zinc-400 tracking-normal">מתחם טו סי</span>
+            </div>
+            <div class="text-[10px] tracking-[0.18em] text-zinc-400 uppercase mt-0.5">Hakadar 30, Netanya • הקדר 30</div>
+          </div>
+        </a>
+
+        <div class="hidden lg:flex items-center gap-6 text-xs uppercase tracking-[0.14em] text-zinc-300 font-medium">
+          <a href="#vibes" class="hover:text-white transition">Lighting</a>
+          <a href="#floorplan" class="hover:text-white transition">380m² Plan</a>
+          <a href="#estimator" class="hover:text-white transition">Estimator</a>
+          <a href="#menu" class="hover:text-white transition">Add-Ons</a>
+          <a href="#gallery" class="hover:text-white transition">Gallery</a>
+          <a href="#specs" class="hover:text-white transition">Tech Specs</a>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button type="button" data-scroll="vibes" title="Change Lighting Mood" class="hidden sm:flex items-center gap-2 px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs text-zinc-200 transition cursor-pointer">
+            <span class="w-2.5 h-2.5 rounded-full accent-bg shadow-[0_0_8px_var(--accent)]"></span>
+            <span id="navVibeLabel" class="font-medium">Sunset Pool</span>
+          </button>
+          <button type="button" id="navBookBtn" class="accent-bg text-obsidian font-semibold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-xl hover:opacity-90 active:scale-95 transition shadow-lg cursor-pointer">
+            Book w/ Yafit
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img
+        src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=2000&q=80"
+        onerror="this.onerror=null;this.src='https://placehold.co/1920x1080/121216/D4AF37?text=2C+LOFT+NETANYA';"
+        alt="2C LOFT Netanya private pool and event space"
+        class="w-full h-full object-cover opacity-35 scale-105"
+      />
+      <div class="absolute inset-0 mood-ambient-layer"></div>
+      <div class="absolute inset-0 opacity-[0.06]" style="background-image: linear-gradient(to right, #fff 1px, transparent 1px), linear-gradient(to bottom, #fff 1px, transparent 1px); background-size: 80px 80px;"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full text-center">
+      <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass border accent-border mb-7">
+        <span class="relative flex h-2.5 w-2.5">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full accent-bg opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2.5 w-2.5 accent-bg"></span>
+        </span>
+        <span class="text-xs sm:text-sm text-zinc-200 tracking-wide">
+          Hakadar 30, Netanya (הקדר 30) • <strong class="accent-text font-semibold">Starting at ₪3,500</strong>
+        </span>
+      </div>
+
+      <h1 class="font-display font-extrabold text-5xl sm:text-7xl lg:text-8xl tracking-tight text-white leading-[0.95] mb-3">
+        2C <span class="font-serif italic font-normal accent-text">LOFT</span>
+      </h1>
+      <div class="text-sm sm:text-lg tracking-[0.25em] uppercase text-zinc-400 font-medium mb-5">מתחם טו סי • Netanya, Israel</div>
+      <p class="max-w-2xl mx-auto text-base sm:text-xl text-zinc-300 font-light leading-relaxed mb-10">
+        380 sqm private industrial-chic event complex with a <strong class="text-white font-medium">10×4m heated & covered pool</strong>, Turbosound NUQ club audio, VIP lounge, outdoor BBQ bar, and <strong class="accent-text font-medium">zero noise limit</strong>.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+        <button type="button" id="heroBookBtn" class="w-full sm:w-auto px-8 py-4 rounded-2xl accent-bg text-obsidian font-bold text-sm uppercase tracking-wider accent-glow hover:opacity-95 active:scale-95 transition cursor-pointer">
+          Book a Tour with Yafit
+        </button>
+        <button type="button" data-scroll="estimator" class="w-full sm:w-auto px-8 py-4 rounded-2xl glass border border-white/15 text-white font-semibold text-sm uppercase tracking-wider hover:border-white/40 transition flex items-center justify-center gap-2 cursor-pointer">
+          <span>Calculate Event Price</span>
+          <svg class="w-4 h-4 accent-text" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 max-w-4xl mx-auto">
+        <div class="glass-card rounded-2xl p-4 sm:p-5 text-left">
+          <div class="text-2xl sm:text-3xl font-display font-bold accent-text">15–250</div>
+          <div class="text-xs uppercase tracking-widest text-zinc-400 mt-1">Event Guests</div>
+        </div>
+        <div class="glass-card rounded-2xl p-4 sm:p-5 text-left">
+          <div class="text-2xl sm:text-3xl font-display font-bold text-white">380 m²</div>
+          <div class="text-xs uppercase tracking-widest text-zinc-400 mt-1">Total Venue + Lawn</div>
+        </div>
+        <div class="glass-card rounded-2xl p-4 sm:p-5 text-left">
+          <div class="text-2xl sm:text-3xl font-display font-bold text-white">10×4m</div>
+          <div class="text-xs uppercase tracking-widest text-zinc-400 mt-1">Heated Pool (26–30°C)</div>
+        </div>
+        <div class="glass-card rounded-2xl p-4 sm:p-5 text-left">
+          <div class="text-2xl sm:text-3xl font-display font-bold text-white">Turbosound</div>
+          <div class="text-xs uppercase tracking-widest text-zinc-400 mt-1">No Noise Limit</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIBE & LIGHTING SWITCHER -->
+  <section id="vibes" class="py-20 sm:py-28 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] accent-text font-semibold">Live Atmosphere</span>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">
+            Control the Loft’s <span class="font-serif italic font-normal accent-text">Lighting Mood</span>
+          </h2>
+          <p class="text-zinc-400 mt-3 max-w-xl">
+            From sunset poolside cocktails to rotating LED club nights and heated winter gatherings — tap a mode below to re-light the entire site live.
+          </p>
+        </div>
+        <div class="glass rounded-2xl px-5 py-3 flex items-center gap-3 self-start">
+          <svg class="w-5 h-5 accent-text shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z"/></svg>
+          <div>
+            <div class="text-[10px] uppercase tracking-widest text-zinc-400">Turbosound NUQ Preset</div>
+            <div id="vibeMusicLabel" class="text-sm font-semibold text-white">Poolside House & Summer Classics (118 BPM)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="vibeGrid">
+        <button type="button" data-vibe="golden" class="vibe-btn text-left glass-card rounded-2xl p-5 border-2 accent-border transition-all cursor-pointer">
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center">✦</span>
+            <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full bg-amber-500/15 text-amber-300 font-semibold">Warm Gold</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Sunset Pool</h3>
+          <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Golden lawn washes, 10×4m pool reflections, BBQ aroma & breezy Netanya evening air.</p>
+        </button>
+
+        <button type="button" data-vibe="neon" class="vibe-btn text-left glass-card rounded-2xl p-5 border-2 border-transparent transition-all cursor-pointer">
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-10 h-10 rounded-xl bg-fuchsia-500/20 text-fuchsia-400 flex items-center justify-center">⚡</span>
+            <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full bg-fuchsia-500/15 text-fuchsia-300 font-semibold">LED Wheel</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Club Mode / LED</h3>
+          <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Rotating light wheel, electric magenta LEDs & Turbosound NUQ bass with no noise limit.</p>
+        </button>
+
+        <button type="button" data-vibe="winter" class="vibe-btn text-left glass-card rounded-2xl p-5 border-2 border-transparent transition-all cursor-pointer">
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-10 h-10 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center">❄</span>
+            <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full bg-sky-500/15 text-sky-300 font-semibold">26–30°C Pool</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Winter Warmth</h3>
+          <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Covered heated pool, infrared patio heaters & crisp cool architectural lighting.</p>
+        </button>
+
+        <button type="button" data-vibe="luxury" class="vibe-btn text-left glass-card rounded-2xl p-5 border-2 border-transparent transition-all cursor-pointer">
+          <div class="flex items-center justify-between mb-4">
+            <span class="w-10 h-10 rounded-xl bg-rose-500/20 text-rose-400 flex items-center justify-center">♛</span>
+            <span class="text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full bg-rose-500/15 text-rose-300 font-semibold">Henna & VIP</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Golden Luxury</h3>
+          <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">Warm intimate rose-gold ambiance tailored for proposals, Henna & Bar/Bat Mitzvahs.</p>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE 380m² FLOOR PLAN / ZONE EXPLORER -->
+  <section id="floorplan" class="py-20 sm:py-28 bg-charcoal/40 border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs uppercase tracking-[0.25em] accent-text font-semibold">380 m² Venue Layout</span>
+        <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">
+          Explore the <span class="font-serif italic font-normal accent-text">2C Loft Zones</span>
+        </h2>
+        <p class="text-zinc-400 mt-3">Click any zone on the interactive floor plan of Hakadar 30, Netanya to inspect dimensions, capacity, and included amenities.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <div class="lg:col-span-7 glass-card rounded-3xl p-5 sm:p-8 flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-4 text-[11px] uppercase tracking-widest text-zinc-400">
+            <span>2C Loft (מתחם טו סי) • 380 m² Blueprint</span>
+            <span id="floorplanActiveIndicator" class="accent-text font-semibold">Active: 01. Pool & Deck</span>
+          </div>
+
+          <div id="floorplanGrid" class="grid grid-cols-12 grid-rows-7 gap-2.5 sm:gap-3 min-h-[380px] sm:min-h-[450px]">
+            <button type="button" data-zone="pool" id="zone-pool" class="zone-btn zone-active col-span-12 row-span-2 rounded-2xl border border-white/15 bg-white/[0.03] hover:bg-white/[0.08] p-4 flex flex-col justify-between text-left transition cursor-pointer">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-display font-bold text-white uppercase tracking-wider">01. Pool & Deck (10×4m)</span>
+                <span class="text-[10px] px-2 py-0.5 rounded-full bg-white/10 text-zinc-300">40 m² • 26–30°C</span>
+              </div>
+              <span class="text-[11px] text-zinc-400">Heated & Covered Winter Pool • Kids Safety Fence • Poolside Lounge</span>
+            </button>
+
+            <button type="button" data-zone="loft" id="zone-loft" class="zone-btn col-span-7 row-span-3 rounded-2xl border border-white/15 bg-white/[0.03] hover:bg-white/[0.08] p-4 flex flex-col justify-between text-left transition cursor-pointer">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-display font-bold text-white uppercase tracking-wider">02. Main Loft & Dance Floor</span>
+                <span class="text-[10px] px-2 py-0.5 rounded-full bg-white/10 text-zinc-300">Up to 250</span>
+              </div>
+              <span class="text-[11px] text-zinc-400">Giant Dance Floor • LED & Rotating Light Wheel • No Noise Limit</span>
+            </button>
+
+            <button type="button" data-zone="vip" id="zone-vip" class="zone-btn col-span-5 row-span-2 rounded-2xl border border-white/15 bg-white/[0.03] hover:bg-white/[0.08] p-3.5 flex flex-col justify-between text-left transition cursor-pointer">
+              <div class="flex items-center justify-between gap-1">
+                <span class="text-xs font-display font-bold text-white uppercase">03. VIP Lounge</span>
+                <span class="text-[10px] px-1.5 py-0.5 rounded bg-white/10 text-zinc-300">TV</span>
+              </div>
+              <span class="text-[10px] text-zinc-400">Large TV • AC • Private Seating</span>
+            </button>
+
+            <button type="button" data-zone="sound" id="zone-sound" class="zone-btn col-span-5 row-span-1 rounded-2xl border border-white/15 bg-white/[0.03] hover:bg-white/[0.08] px-3 py-2 flex items-center justify-between text-left transition cursor-pointer">
+              <span class="text-[11px] font-display font-bold text-white uppercase">05. Sound Booth</span>
+              <span class="text-[10px] text-zinc-400">Turbosound NUQ</span>
+            </button>
+
+            <button type="button" data-zone="bbq" id="zone-bbq" class="zone-btn col-span-6 row-span-2 rounded-2xl border border-white/15 bg-white/[0.03] hover:bg-white/[0.08] p-3 flex flex-col justify-between text-left transition cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-display font-bold text-white uppercase">04. BBQ & Outdoor Bar</span>
+                <span class="text-[10px] text-zinc-400">Mangal + Fridge</span>
+              </div>
+              <span class="text-[10px] text-zinc-400">Entrance Grill • Freezer, Sink & Lawn</span>
+            </button>
+
+            <button type="button" data-zone="facilities" id="zone-facilities" class="zone-btn col-span-6 row-span-2 rounded-2xl border border-white/15 bg-white/[0.03] hover:bg-white/[0.08] p-3 flex flex-col justify-between text-left transition cursor-pointer">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-display font-bold text-white uppercase">06. Restrooms & Safe Room</span>
+                <span class="text-[10px] text-zinc-400">3 Stalls • ממ"ד</span>
+              </div>
+              <span class="text-[10px] text-zinc-400">Free Parking • Wi-Fi • Accessibility</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between" id="zoneDetails">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span id="zoneTag" class="text-[11px] uppercase tracking-widest px-3 py-1 rounded-full accent-border border accent-text font-semibold">Zone 01</span>
+              <span id="zoneSize" class="text-xs sm:text-sm text-zinc-400 font-medium">40 m² • Up to 120 poolside</span>
+            </div>
+            <h3 id="zoneTitle" class="font-display font-bold text-2xl sm:text-3xl text-white">01. Pool & Deck (10×4m)</h3>
+            <p id="zoneDesc" class="text-zinc-300 text-sm leading-relaxed mt-3">
+              Private 40 sqm swimming pool fully fenced for kids' safety. Covered and heated to a comfortable 26–30°C during winter months, framed by lounge seating and poolside lighting.
+            </p>
+
+            <div class="mt-6 pt-6 border-t border-white/10">
+              <div class="text-xs uppercase tracking-widest text-zinc-400 mb-3 font-semibold">Included Specs & Amenities</div>
+              <ul id="zoneSpecs" class="space-y-2.5 text-sm text-zinc-200">
+                <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full accent-bg"></span> 10m × 4m (40 sqm) private swimming pool</li>
+                <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full accent-bg"></span> Heated & covered for winter (26–30°C)</li>
+                <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full accent-bg"></span> Full safety fencing for children</li>
+                <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full accent-bg"></span> Poolside seating & optional lifeguard</li>
+              </ul>
+            </div>
+          </div>
+
+          <button type="button" id="zoneBookBtn" class="mt-8 w-full py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border accent-border text-sm font-semibold text-white transition cursor-pointer">
+            Book a Walkthrough with Yafit
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENT COST & PACKAGE ESTIMATOR -->
+  <section id="estimator" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-xs uppercase tracking-[0.25em] accent-text font-semibold">Instant Quote Builder</span>
+        <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">
+          Build Your <span class="font-serif italic font-normal accent-text">Event Package</span>
+        </h2>
+        <p class="text-zinc-400 mt-3">Base venue rental starts at <strong class="text-white">₪3,500</strong>. Adjust guests (15–250), day, and add-ons for a live estimate in ILS (₪).</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-7 glass-card rounded-3xl p-6 sm:p-8 space-y-8">
+          <div>
+            <label class="block text-xs uppercase tracking-widest text-zinc-400 font-semibold mb-3">1. Select Event Type</label>
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5" id="eventTypeGroup">
+              <button type="button" data-type="Birthday Party" data-base="3500" class="etype-btn px-3 py-3 rounded-xl border accent-border bg-white/10 text-sm font-medium text-white transition cursor-pointer">Birthday Party</button>
+              <button type="button" data-type="Bachelor / Bachelorette" data-base="3900" class="etype-btn px-3 py-3 rounded-xl border border-white/10 bg-white/[0.03] text-sm font-medium text-zinc-300 hover:bg-white/5 transition cursor-pointer">Bachelor / Bachelorette</button>
+              <button type="button" data-type="Bar / Bat Mitzvah" data-base="4800" class="etype-btn px-3 py-3 rounded-xl border border-white/10 bg-white/[0.03] text-sm font-medium text-zinc-300 hover:bg-white/5 transition cursor-pointer">Bar / Bat Mitzvah</button>
+              <button type="button" data-type="Henna / After-Wedding" data-base="4500" class="etype-btn px-3 py-3 rounded-xl border border-white/10 bg-white/[0.03] text-sm font-medium text-zinc-300 hover:bg-white/5 transition cursor-pointer">Henna / After-Wedding</button>
+              <button type="button" data-type="Corporate / Team Event" data-base="4200" class="etype-btn px-3 py-3 rounded-xl border border-white/10 bg-white/[0.03] text-sm font-medium text-zinc-300 hover:bg-white/5 transition cursor-pointer">Corporate / Team Event</button>
+              <button type="button" data-type="Shabbat Chatan / Proposal" data-base="3500" class="etype-btn px-3 py-3 rounded-xl border border-white/10 bg-white/[0.03] text-sm font-medium text-zinc-300 hover:bg-white/5 transition cursor-pointer">Shabbat Chatan / Proposal</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+              <label for="guestSlider" class="text-xs uppercase tracking-widest text-zinc-400 font-semibold">2. Guest Count (15–250)</label>
+              <div class="flex items-center gap-2">
+                <button type="button" id="guestMinusBtn" aria-label="Decrease guests" class="w-9 h-9 rounded-xl glass border border-white/15 hover:border-white/40 text-white font-bold text-lg flex items-center justify-center active:scale-95 transition cursor-pointer">−</button>
+                <span class="font-display font-bold text-xl accent-text min-w-[105px] text-center"><span id="guestCountVal">60</span> Guests</span>
+                <button type="button" id="guestPlusBtn" aria-label="Increase guests" class="w-9 h-9 rounded-xl glass border border-white/15 hover:border-white/40 text-white font-bold text-lg flex items-center justify-center active:scale-95 transition cursor-pointer">+</button>
+              </div>
+            </div>
+            <input type="range" id="guestSlider" min="15" max="250" value="60" step="5" class="loft-slider" />
+            <div class="flex justify-between text-[11px] text-zinc-500 mt-2">
+              <span>15</span><span>75</span><span>150</span><span>250 max</span>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs uppercase tracking-widest text-zinc-400 font-semibold mb-3">3. Day of the Week</label>
+            <div class="grid grid-cols-2 gap-3">
+              <button type="button" data-day="weekday" data-mult="1" class="day-btn px-4 py-3.5 rounded-xl border accent-border bg-white/10 text-sm font-medium text-white transition cursor-pointer">
+                Sun – Wed (Weekday)
+              </button>
+              <button type="button" data-day="weekend" data-mult="1.3" class="day-btn px-4 py-3.5 rounded-xl border border-white/10 bg-white/[0.03] text-sm font-medium text-zinc-300 transition cursor-pointer">
+                Thu – Sat (Weekend +30%)
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs uppercase tracking-widest text-zinc-400 font-semibold mb-3">4. Optional Add-Ons</label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="addonsGrid">
+              <label class="flex items-center justify-between p-3.5 rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] cursor-pointer transition">
+                <div class="flex items-center gap-3">
+                  <input type="checkbox" class="addon-check accent-amber-400 w-4 h-4 rounded" data-name="Heated Pool (26–30°C)" data-perguest="0" data-flat="800" checked />
+                  <span class="text-sm text-white">Heated Pool (26–30°C)</span>
+                </div>
+                <span class="text-xs text-zinc-400">₪800</span>
+              </label>
+              <label class="flex items-center justify-between p-3.5 rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] cursor-pointer transition">
+                <div class="flex items-center gap-3">
+                  <input type="checkbox" class="addon-check accent-amber-400 w-4 h-4 rounded" data-name="DJ Services" data-perguest="0" data-flat="2200" checked />
+                  <span class="text-sm text-white">DJ Services</span>
+                </div>
+                <span class="text-xs text-zinc-400">₪2,200</span>
+              </label>
+              <label class="flex items-center justify-between p-3.5 rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] cursor-pointer transition">
+                <div class="flex items-center gap-3">
+                  <input type="checkbox" class="addon-check accent-amber-400 w-4 h-4 rounded" data-name="Certified Lifeguard" data-perguest="0" data-flat="1200" />
+                  <span class="text-sm text-white">Lifeguard Services</span>
+                </div>
+                <span class="text-xs text-zinc-400">₪1,200</span>
+              </label>
+              <label class="flex items-center justify-between p-3.5 rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] cursor-pointer transition">
+                <div class="flex items-center gap-3">
+                  <input type="checkbox" class="addon-check accent-amber-400 w-4 h-4 rounded" data-name="Event Design & Decor" data-perguest="0" data-flat="1800" />
+                  <span class="text-sm text-white">Event Design / Decor</span>
+                </div>
+                <span class="text-xs text-zinc-400">₪1,800</span>
+              </label>
+              <label class="flex items-center justify-between p-3.5 rounded-xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] cursor-pointer transition sm:col-span-2">
+                <div class="flex items-center gap-3">
+                  <input type="checkbox" class="addon-check accent-amber-400 w-4 h-4 rounded" data-name="Catering / Hospitality Package" data-perguest="110" data-flat="0" />
+                  <span class="text-sm text-white">Catering / Hospitality Package</span>
+                </div>
+                <span class="text-xs text-zinc-400">₪110/guest</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 glass-card rounded-3xl p-6 sm:p-8 lg:sticky lg:top-28 border accent-border">
+          <div class="flex items-center justify-between mb-5">
+            <span class="text-xs uppercase tracking-widest accent-text font-semibold">Live Estimate</span>
+            <span id="summaryMeta" class="text-xs text-zinc-400">60 Guests • Weekday</span>
+          </div>
+
+          <div id="breakdownList" class="space-y-3 text-sm border-b border-white/10 pb-5 mb-5"></div>
+
+          <div class="flex items-end justify-between mb-6">
+            <div>
+              <div class="text-xs uppercase tracking-widest text-zinc-400">Estimated Total</div>
+              <div class="text-[11px] text-zinc-500 mt-0.5">Final quote confirmed directly with Yafit</div>
+            </div>
+            <div id="totalEstimate" class="font-display font-extrabold text-3xl sm:text-4xl accent-text">₪6,500</div>
+          </div>
+
+          <button type="button" id="lockQuoteBtn" class="w-full py-4 rounded-2xl accent-bg text-obsidian font-bold text-sm uppercase tracking-wider accent-glow hover:opacity-95 active:scale-95 transition cursor-pointer">
+            Send Quote to Yafit (WhatsApp)
+          </button>
+          <p class="text-[11px] text-center text-zinc-500 mt-3">Direct contact: Yafit (יפית) • 055-4541911</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOSPITALITY & ADD-ON SHOWCASE -->
+  <section id="menu" class="py-20 sm:py-28 bg-charcoal/40 border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] accent-text font-semibold">Full Event Production</span>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">
+            Hospitality & <span class="font-serif italic font-normal accent-text">Add-Ons</span>
+          </h2>
+        </div>
+
+        <div class="flex items-center gap-2 p-1.5 rounded-2xl glass self-start">
+          <button type="button" data-tab="services" class="menu-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold accent-bg text-obsidian transition cursor-pointer">DJ, Lifeguard & Decor</button>
+          <button type="button" data-tab="catering" class="menu-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-zinc-300 hover:text-white transition cursor-pointer">BBQ & Catering</button>
+        </div>
+      </div>
+
+      <div id="menuGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- GALLERY & LIGHTBOX -->
+  <section id="gallery" class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] accent-text font-semibold">Visual Archive</span>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">
+            2C Loft <span class="font-serif italic font-normal accent-text">Gallery</span>
+          </h2>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-filter="all" class="gal-btn px-4 py-2 rounded-xl text-xs font-semibold accent-bg text-obsidian transition cursor-pointer">All</button>
+          <button type="button" data-filter="pool" class="gal-btn px-4 py-2 rounded-xl text-xs font-semibold glass text-zinc-300 hover:text-white transition cursor-pointer">Pool & Winter Cover</button>
+          <button type="button" data-filter="dance" class="gal-btn px-4 py-2 rounded-xl text-xs font-semibold glass text-zinc-300 hover:text-white transition cursor-pointer">Dance Floor & Sound</button>
+          <button type="button" data-filter="vip" class="gal-btn px-4 py-2 rounded-xl text-xs font-semibold glass text-zinc-300 hover:text-white transition cursor-pointer">VIP Lounge</button>
+          <button type="button" data-filter="lawn" class="gal-btn px-4 py-2 rounded-xl text-xs font-semibold glass text-zinc-300 hover:text-white transition cursor-pointer">Lawn & BBQ</button>
+        </div>
+      </div>
+
+      <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5"></div>
+    </div>
+  </section>
+
+  <!-- SOUND & TECH SPECS -->
+  <section id="specs" class="py-20 sm:py-28 bg-charcoal/40 border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] accent-text font-semibold">Authentic Venue Specs</span>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">
+            Sound & <span class="font-serif italic font-normal accent-text">Tech Specs</span>
+          </h2>
+        </div>
+        <button type="button" id="openSpecsBtn" class="self-start md:self-auto px-6 py-3 rounded-xl glass border accent-border text-sm font-semibold text-white hover:bg-white/10 transition flex items-center gap-2 cursor-pointer">
+          <span>Open Full Tech Rider</span>
+          <svg class="w-4 h-4 accent-text" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="glass-card rounded-2xl p-6">
+          <div class="text-xs uppercase tracking-widest text-zinc-400 mb-2">Audio Rig</div>
+          <div class="font-display font-bold text-xl text-white mb-2">Turbosound NUQ</div>
+          <p class="text-xs text-zinc-400 leading-relaxed">World-class Turbosound NUQ club audio system with zero noise limit (ללא הגבלת רעש).</p>
+        </div>
+        <div class="glass-card rounded-2xl p-6">
+          <div class="text-xs uppercase tracking-widest text-zinc-400 mb-2">Private Pool</div>
+          <div class="font-display font-bold text-xl text-white mb-2">40 m² Heated</div>
+          <p class="text-xs text-zinc-400 leading-relaxed">10m × 4m pool, fenced for kids' safety, covered & heated to 26–30°C all winter.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-6">
+          <div class="text-xs uppercase tracking-widest text-zinc-400 mb-2">Climate Control</div>
+          <div class="font-display font-bold text-xl text-white mb-2">AC + Chillers</div>
+          <p class="text-xs text-zinc-400 leading-relaxed">Full air conditioning, outdoor chillers for summer, and infrared heaters for winter nights.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-6">
+          <div class="text-xs uppercase tracking-widest text-zinc-400 mb-2">Safety & Access</div>
+          <div class="font-display font-bold text-xl text-white mb-2">Safe Room & More</div>
+          <p class="text-xs text-zinc-400 leading-relaxed">Safe room (מרחב מוגן), 3 separate restroom stalls, free parking, Wi-Fi & partial accessibility.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-[0.25em] accent-text font-semibold">Real Reviews</span>
+        <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">
+          Hosted at <span class="font-serif italic font-normal accent-text">2C LOFT Netanya</span>
+        </h2>
+      </div>
+
+      <div class="flex lg:grid lg:grid-cols-3 gap-5 overflow-x-auto no-scrollbar pb-2">
+        <div class="min-w-[85%] sm:min-w-[45%] lg:min-w-0 glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <p class="text-zinc-200 text-sm sm:text-base leading-relaxed italic font-serif">
+            “We threw a surprise birthday for 140 guests at Hakadar 30. The Turbosound system hit so hard, no noise curfew, and the heated pool stayed perfect all night!”
+          </p>
+          <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+            <div>
+              <div class="font-semibold text-white text-sm">Lior & Shir</div>
+              <div class="text-xs text-zinc-400">Birthday Party • 140 Guests</div>
+            </div>
+            <span class="accent-text text-sm">★★★★★</span>
+          </div>
+        </div>
+
+        <div class="min-w-[85%] sm:min-w-[45%] lg:min-w-0 glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <p class="text-zinc-200 text-sm sm:text-base leading-relaxed italic font-serif">
+            “Yafit was incredible from the first call. The outdoor bar, mangal station, and huge fenced lawn made our son’s Bar Mitzvah stress-free for parents and kids.”
+          </p>
+          <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+            <div>
+              <div class="font-semibold text-white text-sm">Avi Mizrahi</div>
+              <div class="text-xs text-zinc-400">Bar Mitzvah • 180 Guests</div>
+            </div>
+            <span class="accent-text text-sm">★★★★★</span>
+          </div>
+        </div>
+
+        <div class="min-w-[85%] sm:min-w-[45%] lg:min-w-0 glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <p class="text-zinc-200 text-sm sm:text-base leading-relaxed italic font-serif">
+            “Hands down the best bachelorette loft in the Sharon area. Clean VIP lounge, giant TV, plenty of parking right outside, and amazing energy until sunrise.”
+          </p>
+          <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between">
+            <div>
+              <div class="font-semibold text-white text-sm">Talia Cohen</div>
+              <div class="text-xs text-zinc-400">Bachelorette Party • 45 Guests</div>
+            </div>
+            <span class="accent-text text-sm">★★★★★</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/10 py-12 bg-obsidian">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-3">
+        <span class="font-display font-bold text-white tracking-[0.2em]">2C LOFT (מתחם טו סי)</span>
+        <span>•</span>
+        <span>Hakadar 30, Netanya (הקדר 30, נתניה)</span>
+        <span>•</span>
+        <a href="tel:0554541911" class="accent-text hover:underline font-semibold">Yafit: 055-4541911</a>
+      </div>
+      <div>© 2027 2C LOFT Netanya. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- TECH SPECS DRAWER -->
+  <div id="specsDrawerBackdrop" class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden"></div>
+  <aside id="specsDrawer" class="fixed top-0 right-0 h-full w-full max-w-md glass z-[60] transform translate-x-full transition-transform duration-300 p-6 sm:p-8 overflow-y-auto border-l border-white/10">
+    <div class="flex items-center justify-between mb-6">
+      <h3 class="font-display font-bold text-2xl text-white">Full Tech Rider</h3>
+      <button type="button" id="closeSpecsBtn" class="p-2 rounded-xl bg-white/5 hover:bg-white/10 text-zinc-300 cursor-pointer">✕</button>
+    </div>
+    <div class="space-y-6 text-sm">
+      <div>
+        <div class="text-xs uppercase tracking-widest accent-text font-semibold mb-2">Location & Dimensions</div>
+        <p class="text-zinc-300 leading-relaxed">• Hakadar 30, Netanya (הקדר 30, נתניה)<br>• 380 sqm total indoor + outdoor complex<br>• Capacity: 15 to 250 guests for events<br>• Free parking directly on site</p>
+      </div>
+      <div>
+        <div class="text-xs uppercase tracking-widest accent-text font-semibold mb-2">Audio & Lighting</div>
+        <p class="text-zinc-300 leading-relaxed">• World-class Turbosound NUQ sound system<br>• LED lighting & rotating light wheel<br>• Dedicated stage / giant dance floor<br>• No noise limit (ללא הגבלת רעש)</p>
+      </div>
+      <div>
+        <div class="text-xs uppercase tracking-widest accent-text font-semibold mb-2">Pool & Outdoor Amenities</div>
+        <p class="text-zinc-300 leading-relaxed">• 40 sqm (10m × 4m) private swimming pool<br>• Fenced for children's safety<br>• Covered & heated for winter (26–30°C)<br>• Outdoor bar (fridge, freezer, sink)<br>• BBQ / mangal station at entrance & sprawling lawn</p>
+      </div>
+      <div>
+        <div class="text-xs uppercase tracking-widest accent-text font-semibold mb-2">Comfort, Safety & Facilities</div>
+        <p class="text-zinc-300 leading-relaxed">• Air conditioning + chillers + infrared winter heaters<br>• Safe room (מרחב מוגן / ממ"ד)<br>• 3 separate restroom stalls<br>• High-speed Wi-Fi & partial accessibility<br>• VIP lounge with large TV</p>
+      </div>
+    </div>
+    <a href="tel:0554541911" class="mt-8 block text-center w-full py-3.5 rounded-xl accent-bg text-obsidian font-bold text-sm uppercase tracking-wider">Call Yafit: 055-4541911</a>
+  </aside>
+
+  <!-- GALLERY LIGHTBOX MODAL -->
+  <div id="lightboxModal" class="fixed inset-0 bg-black/90 backdrop-blur-md z-[60] hidden items-center justify-center p-4">
+    <div class="max-w-4xl w-full glass-card rounded-3xl overflow-hidden border border-white/15">
+      <div class="relative">
+        <img id="lightboxImg" src="" alt="" class="w-full max-h-[70vh] object-cover" />
+        <button type="button" id="closeLightboxBtn" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/70 text-white hover:bg-black flex items-center justify-center cursor-pointer">✕</button>
+      </div>
+      <div class="p-5 flex items-center justify-between gap-4">
+        <div>
+          <h4 id="lightboxTitle" class="font-display font-bold text-lg text-white"></h4>
+          <p id="lightboxCat" class="text-xs uppercase tracking-widest accent-text mt-0.5"></p>
+        </div>
+        <button type="button" id="lightboxBookBtn" class="px-4 py-2 rounded-xl accent-bg text-obsidian text-xs font-bold cursor-pointer">Book This Vibe</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOOKING & VIP TOUR MODAL -->
+  <div id="bookingModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-[60] hidden items-center justify-center p-4">
+    <div class="w-full max-w-lg glass-card rounded-3xl p-6 sm:p-8 border accent-border relative max-h-[92vh] overflow-y-auto">
+      <button type="button" id="closeBookingBtn" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-white/5 hover:bg-white/10 text-zinc-300 flex items-center justify-center cursor-pointer">✕</button>
+
+      <div id="bookingFormWrap">
+        <span class="text-xs uppercase tracking-widest accent-text font-semibold">Direct Booking • Hakadar 30, Netanya</span>
+        <h3 class="font-display font-bold text-2xl sm:text-3xl text-white mt-1 mb-2">Book with Yafit (יפית)</h3>
+        <p class="text-xs text-zinc-400 mb-6">Call <a href="tel:0554541911" class="accent-text font-semibold hover:underline">055-4541911</a> or send your event details directly via WhatsApp below.</p>
+
+        <div id="quotePrefillBadge" class="hidden mb-5 p-3.5 rounded-xl bg-white/5 border accent-border text-xs text-zinc-200"></div>
+
+        <form id="bookingForm" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <input required type="text" id="bName" placeholder="Full Name" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-400" />
+            <input required type="tel" id="bPhone" placeholder="Phone Number" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-400" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <select id="bType" class="w-full px-4 py-3 rounded-xl bg-obsidian border border-white/10 text-sm text-white focus:outline-none focus:border-amber-400">
+              <option value="Birthday Party">Birthday Party</option>
+              <option value="Bachelor / Bachelorette">Bachelor / Bachelorette</option>
+              <option value="Bar / Bat Mitzvah">Bar / Bat Mitzvah</option>
+              <option value="Henna / After-Wedding">Henna / After-Wedding</option>
+              <option value="Corporate / Team Event">Corporate / Team Event</option>
+              <option value="Shabbat Chatan / Proposal">Shabbat Chatan / Proposal</option>
+            </select>
+            <input type="number" id="bGuests" min="15" max="250" placeholder="Guest Count (15–250)" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-amber-400" />
+          </div>
+          <input type="date" id="bDate" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-zinc-200 focus:outline-none focus:border-amber-400" />
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+            <button type="submit" class="w-full py-4 rounded-2xl accent-bg text-obsidian font-bold text-sm uppercase tracking-wider accent-glow hover:opacity-95 transition cursor-pointer">
+              Send via WhatsApp
+            </button>
+            <a href="tel:0554541911" class="w-full py-4 rounded-2xl glass border border-white/15 text-white font-semibold text-sm uppercase tracking-wider text-center hover:bg-white/10 transition flex items-center justify-center">
+              Call 055-4541911
+            </a>
+          </div>
+        </form>
+      </div>
+
+      <div id="bookingSuccess" class="hidden text-center py-8">
+        <div class="w-16 h-16 rounded-full accent-bg text-obsidian flex items-center justify-center mx-auto mb-5 text-3xl font-bold">✓</div>
+        <h3 class="font-display font-bold text-2xl text-white">WhatsApp Ready!</h3>
+        <p class="text-sm text-zinc-300 mt-2 max-w-sm mx-auto">Your event details for <strong id="confirmName" class="accent-text"></strong> are ready for Yafit (055-4541911).</p>
+        <a id="waDirectLink" href="https://wa.me/972554541911" target="_blank" rel="noopener" class="inline-block mt-5 px-7 py-3.5 rounded-xl accent-bg text-obsidian text-sm font-bold uppercase tracking-wider">Open WhatsApp Chat</a>
+        <button type="button" id="backToLoftBtn" class="block mx-auto mt-3 px-6 py-2.5 rounded-xl glass border border-white/15 text-xs font-semibold text-zinc-300 cursor-pointer">Back to 2C LOFT</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- APPLICATION SCRIPT (ZERO DUPLICATES, DOMContentLoaded SAFE) -->
+  <script>
+    (function () {
+      'use strict';
+
+      const VIBES = {
+        golden: {
+          name: 'Sunset Pool',
+          music: 'Poolside House & Summer Classics (118 BPM)',
+          accent: '#D4AF37',
+          accent2: '#F59E0B',
+          rgb: '212, 175, 55',
+          glow: 'rgba(212, 175, 55, 0.24)',
+          glow2: 'rgba(245, 158, 11, 0.14)',
+          overlay: 'rgba(24, 16, 6, 0.45)',
+        },
+        neon: {
+          name: 'Club Mode / LED',
+          music: 'Turbosound NUQ Peak-Hour EDM & Mizrahit (128 BPM)',
+          accent: '#E879F9',
+          accent2: '#22D3EE',
+          rgb: '232, 121, 249',
+          glow: 'rgba(232, 121, 249, 0.26)',
+          glow2: 'rgba(34, 211, 238, 0.18)',
+          overlay: 'rgba(22, 6, 30, 0.5)',
+        },
+        winter: {
+          name: 'Winter Warmth',
+          music: 'Acoustic Chill & Heated Poolside Lounge (104 BPM)',
+          accent: '#38BDF8',
+          accent2: '#818CF8',
+          rgb: '56, 189, 248',
+          glow: 'rgba(56, 189, 248, 0.22)',
+          glow2: 'rgba(129, 140, 248, 0.15)',
+          overlay: 'rgba(6, 16, 28, 0.52)',
+        },
+        luxury: {
+          name: 'Golden Luxury',
+          music: 'Henna, Proposal & VIP Celebration Mix (110 BPM)',
+          accent: '#FB7185',
+          accent2: '#F59E0B',
+          rgb: '251, 113, 133',
+          glow: 'rgba(251, 113, 133, 0.22)',
+          glow2: 'rgba(245, 158, 11, 0.12)',
+          overlay: 'rgba(28, 8, 14, 0.52)',
+        },
+      };
+
+      const ZONES = {
+        pool: {
+          tag: 'Zone 01',
+          indicator: 'Active: 01. Pool & Deck',
+          size: '40 m² • Up to 120 poolside',
+          title: '01. Pool & Deck (10×4m)',
+          desc: "Private 40 sqm swimming pool fully fenced for kids' safety. Covered and heated to a comfortable 26–30°C during winter months, framed by lounge seating and poolside lighting.",
+          specs: [
+            '10m × 4m (40 sqm) private swimming pool',
+            'Heated & covered for winter (26–30°C)',
+            'Full safety fencing for children',
+            'Poolside seating & optional lifeguard',
+          ],
+        },
+        loft: {
+          tag: 'Zone 02',
+          indicator: 'Active: 02. Main Loft',
+          size: 'Main Hall • Up to 250 guests',
+          title: '02. Main Loft & Dance Floor',
+          desc: 'Spacious indoor party floor engineered with a giant dance floor, rotating LED light wheel, and zero noise limit (ללא הגבלת רעש).',
+          specs: [
+            'Giant dance floor & elevated stage area',
+            'LED lighting & rotating light wheel',
+            'Air conditioning & outdoor chillers',
+            'Zero noise curfew for late-night events',
+          ],
+        },
+        vip: {
+          tag: 'Zone 03',
+          indicator: 'Active: 03. VIP Lounge',
+          size: 'Private Suite • Large TV & AC',
+          title: '03. VIP Lounge',
+          desc: 'A stylish lounge suite tucked beside the main hall featuring plush seating, a large TV screen, Wi-Fi, and dedicated climate control for relaxing or hosting VIP guests.',
+          specs: [
+            'Large TV for slideshows, sports & karaoke',
+            'Plush modular VIP seating',
+            'Dedicated AC & high-speed Wi-Fi',
+            'Ideal for hosts, brides/grooms & executive guests',
+          ],
+        },
+        bbq: {
+          tag: 'Zone 04',
+          indicator: 'Active: 04. BBQ & Bar',
+          size: 'Entrance Grill + Outdoor Bar',
+          title: '04. BBQ & Outdoor Bar',
+          desc: 'Dedicated BBQ / mangal station at the entrance plus a full outdoor bar with fridge, freezer, sink, and sprawling lawn seating.',
+          specs: [
+            'Dedicated BBQ / mangal station at entrance',
+            'Outdoor bar with fridge, freezer & sink',
+            'Sprawling lawn with umbrellas & heaters',
+            'Seamless catering & drink staging',
+          ],
+        },
+        sound: {
+          tag: 'Zone 05',
+          indicator: 'Active: 05. Sound Booth',
+          size: 'Turbosound NUQ Rig',
+          title: '05. Sound Booth & DJ Deck',
+          desc: 'Club-grade Turbosound NUQ audio architecture calibrated for punchy low-end and crystal vocals across the dance floor and pool deck.',
+          specs: [
+            'Turbosound NUQ professional PA system',
+            'Plug-and-play DJ booth & stage monitors',
+            'Synced indoor/outdoor zone control',
+            'No noise limit (ללא הגבלת רעש)',
+          ],
+        },
+        facilities: {
+          tag: 'Zone 06',
+          indicator: 'Active: 06. Restrooms & Safe Room',
+          size: '3 Stalls • Safe Room (ממ"ד)',
+          title: '06. Restrooms, Safe Room & Parking',
+          desc: 'Built for stress-free large events with 3 separate restroom stalls, a certified safe room (מרחב מוגן), free parking, and partial accessibility.',
+          specs: [
+            '3 separate restroom stalls',
+            'Certified safe room (מרחב מוגן / ממ"ד)',
+            'Free on-site parking at Hakadar 30',
+            'Partial accessibility & full Wi-Fi',
+          ],
+        },
+      };
+
+      const MENU_DATA = {
+        services: [
+          { name: 'Pro DJ Services', tag: 'Turbosound Ready', desc: 'Experienced event DJs synced directly to our Turbosound NUQ rig and rotating LED light wheel.', img: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=80' },
+          { name: 'Certified Lifeguard', tag: 'Pool Safety', desc: 'Licensed lifeguard supervising the 10×4m heated pool so parents and hosts can relax completely.', img: 'https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=800&q=80' },
+          { name: 'Custom Event Design', tag: 'Decor & Balloons', desc: 'Tailored balloon arches, floral tables, Henna drapery, and custom signage for any theme.', img: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80' },
+        ],
+        catering: [
+          { name: 'BBQ / Mangal Station', tag: 'Entrance Grill', desc: 'Fire-grilled meats, skewers, fresh salads, and warm pita right from our dedicated mangal zone.', img: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80' },
+          { name: 'Finger Food & Platters', tag: 'Poolside Friendly', desc: 'Curated grazing boards, sliders, arancini, and fresh seasonal fruit for effortless mingling.', img: 'https://images.unsplash.com/photo-1541014741259-de529411b96a?auto=format&fit=crop&w=800&q=80' },
+          { name: 'Outdoor Bar Package', tag: 'Fridge & Freezer Ready', desc: 'Full bar setup stocked with ice, mixers, cocktails, and chillers for hot Netanya afternoons.', img: 'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=80' },
+        ],
+      };
+
+      const GALLERY_ITEMS = [
+        { title: '10×4m Heated Pool & Night Glow', cat: 'pool', label: 'Pool & Winter Cover', img: 'https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=900&q=80' },
+        { title: 'Turbosound NUQ Dance Floor', cat: 'dance', label: 'Dance Floor & Sound', img: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=80' },
+        { title: 'VIP Lounge & Large TV', cat: 'vip', label: 'VIP Lounge', img: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80' },
+        { title: 'Covered Winter Pool Setup', cat: 'pool', label: 'Pool & Winter Cover', img: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=900&q=80' },
+        { title: 'LED Rotating Light Wheel', cat: 'dance', label: 'Dance Floor & Sound', img: 'https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=80' },
+        { title: 'Sprawling Lawn & BBQ Area', cat: 'lawn', label: 'Lawn & BBQ', img: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=80' },
+      ];
+
+      let toastTimer = null;
+      function showToast(message) {
+        const banner = document.getElementById('toastBanner');
+        const text = document.getElementById('toastText');
+        if (!banner || !text) return;
+        text.textContent = message;
+        banner.classList.remove('opacity-0', 'translate-y-3');
+        banner.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          banner.classList.add('opacity-0', 'translate-y-3');
+          banner.classList.remove('opacity-100', 'translate-y-0');
+        }, 2200);
+      }
+
+      function formatILS(num) {
+        return '₪' + Math.round(num).toLocaleString('en-US');
+      }
+
+      const calcState = {
+        type: 'Birthday Party',
+        base: 3500,
+        guests: 60,
+        day: 'weekday',
+        mult: 1,
+        total: 6500,
+      };
+
+      function setGuestCount(nextGuests, notify) {
+        const clamped = Math.max(15, Math.min(250, Number(nextGuests) || 60));
+        calcState.guests = clamped;
+        const slider = document.getElementById('guestSlider');
+        const display = document.getElementById('guestCountVal');
+        if (slider) slider.value = String(clamped);
+        if (display) display.textContent = String(clamped);
+        updateEstimator();
+        if (notify) showToast(`Guest count: ${clamped} • Estimate ${formatILS(calcState.total)}`);
+      }
+
+      function updateEstimator() {
+        const venueCost = calcState.base * calcState.mult;
+        const items = [{ label: `Venue Rental (${calcState.type})`, val: venueCost }];
+        let sum = venueCost;
+
+        document.querySelectorAll('.addon-check:checked').forEach((chk) => {
+          const flat = Number(chk.dataset.flat) || 0;
+          const perGuest = Number(chk.dataset.perguest) || 0;
+          const cost = flat + perGuest * calcState.guests;
+          items.push({ label: chk.dataset.name, val: cost });
+          sum += cost;
+        });
+
+        calcState.total = sum;
+        const meta = document.getElementById('summaryMeta');
+        const breakdown = document.getElementById('breakdownList');
+        const totalEl = document.getElementById('totalEstimate');
+        if (meta) meta.textContent = `${calcState.guests} Guests • ${calcState.day === 'weekend' ? 'Weekend' : 'Weekday'}`;
+        if (breakdown) {
+          breakdown.innerHTML = items
+            .map((i) => `<div class="flex items-center justify-between text-zinc-300"><span>${i.label}</span><span class="font-medium text-white">${formatILS(i.val)}</span></div>`)
+            .join('');
+        }
+        if (totalEl) totalEl.textContent = formatILS(sum);
+      }
+
+      function selectZone(zoneId, notify) {
+        const z = ZONES[zoneId];
+        if (!z) return;
+
+        document.querySelectorAll('.zone-btn').forEach((btn) => {
+          btn.classList.toggle('zone-active', btn.dataset.zone === zoneId);
+        });
+
+        const indicator = document.getElementById('floorplanActiveIndicator');
+        const tag = document.getElementById('zoneTag');
+        const size = document.getElementById('zoneSize');
+        const title = document.getElementById('zoneTitle');
+        const desc = document.getElementById('zoneDesc');
+        const specs = document.getElementById('zoneSpecs');
+
+        if (indicator) indicator.textContent = z.indicator;
+        if (tag) tag.textContent = z.tag;
+        if (size) size.textContent = z.size;
+        if (title) title.textContent = z.title;
+        if (desc) desc.textContent = z.desc;
+        if (specs) {
+          specs.innerHTML = z.specs
+            .map((s) => `<li class="flex items-center gap-2.5 fade-in"><span class="w-1.5 h-1.5 rounded-full accent-bg"></span> ${s}</li>`)
+            .join('');
+        }
+
+        if (notify) showToast(`Viewing ${z.title}`);
+      }
+
+      function applyVibe(key, notify) {
+        const v = VIBES[key];
+        if (!v) return;
+        const root = document.documentElement;
+        root.style.setProperty('--accent', v.accent);
+        root.style.setProperty('--accent-2', v.accent2);
+        root.style.setProperty('--accent-rgb', v.rgb);
+        root.style.setProperty('--glow-color', v.glow);
+        root.style.setProperty('--glow-secondary', v.glow2);
+        root.style.setProperty('--mood-overlay', v.overlay);
+
+        const navLabel = document.getElementById('navVibeLabel');
+        const musicLabel = document.getElementById('vibeMusicLabel');
+        if (navLabel) navLabel.textContent = v.name;
+        if (musicLabel) musicLabel.textContent = v.music;
+
+        document.querySelectorAll('.vibe-btn').forEach((b) => {
+          const isMatch = b.dataset.vibe === key;
+          b.classList.toggle('accent-border', isMatch);
+          b.classList.toggle('border-transparent', !isMatch);
+        });
+
+        if (notify) showToast(`Lighting mood: ${v.name}`);
+      }
+
+      function switchMenuTab(tab) {
+        const items = MENU_DATA[tab] || MENU_DATA.services;
+        document.querySelectorAll('.menu-tab').forEach((b) => {
+          const active = b.dataset.tab === tab;
+          b.classList.toggle('accent-bg', active);
+          b.classList.toggle('text-obsidian', active);
+          b.classList.toggle('text-zinc-300', !active);
+        });
+
+        const grid = document.getElementById('menuGrid');
+        if (!grid) return;
+        grid.innerHTML = items
+          .map((item) => `
+            <div class="glass-card rounded-2xl overflow-hidden fade-in flex flex-col">
+              <div class="h-48 overflow-hidden relative">
+                <img src="${item.img}" onerror="this.onerror=null;this.src='https://placehold.co/600x400/121216/D4AF37?text=2C+LOFT';" alt="${item.name}" class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+                <span class="absolute top-3 left-3 text-[10px] uppercase tracking-widest px-2.5 py-1 rounded-full bg-obsidian/80 backdrop-blur accent-text font-semibold border accent-border">${item.tag}</span>
+              </div>
+              <div class="p-5">
+                <h3 class="font-display font-bold text-lg text-white">${item.name}</h3>
+                <p class="text-xs text-zinc-400 mt-1.5 leading-relaxed">${item.desc}</p>
+              </div>
+            </div>
+          `)
+          .join('');
+      }
+
+      function filterGallery(filter) {
+        document.querySelectorAll('.gal-btn').forEach((b) => {
+          const active = b.dataset.filter === filter;
+          b.classList.toggle('accent-bg', active);
+          b.classList.toggle('text-obsidian', active);
+          b.classList.toggle('glass', !active);
+          b.classList.toggle('text-zinc-300', !active);
+        });
+
+        const list = filter === 'all' ? GALLERY_ITEMS : GALLERY_ITEMS.filter((i) => i.cat === filter);
+        const grid = document.getElementById('galleryGrid');
+        if (!grid) return;
+        grid.innerHTML = list
+          .map((item) => `
+            <div data-img="${item.img}" data-title="${item.title}" data-label="${item.label}" class="gallery-card group relative h-64 rounded-2xl overflow-hidden cursor-pointer border border-white/10 fade-in">
+              <img src="${item.img}" onerror="this.onerror=null;this.src='https://placehold.co/600x400/121216/D4AF37?text=2C+LOFT';" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-110 transition duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent p-5 flex flex-col justify-end">
+                <span class="text-[10px] uppercase tracking-widest accent-text font-semibold">${item.label}</span>
+                <h4 class="font-display font-bold text-lg text-white">${item.title}</h4>
+              </div>
+            </div>
+          `)
+          .join('');
+      }
+
+      function toggleSpecsDrawer(open) {
+        const drawer = document.getElementById('specsDrawer');
+        const backdrop = document.getElementById('specsDrawerBackdrop');
+        if (!drawer || !backdrop) return;
+        drawer.classList.toggle('drawer-open', open);
+        backdrop.classList.toggle('hidden', !open);
+      }
+
+      function openLightbox(img, title, cat) {
+        const modal = document.getElementById('lightboxModal');
+        if (!modal) return;
+        document.getElementById('lightboxImg').src = img;
+        document.getElementById('lightboxTitle').textContent = title;
+        document.getElementById('lightboxCat').textContent = cat;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeLightbox() {
+        const modal = document.getElementById('lightboxModal');
+        if (!modal) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      function openBookingModal(prefill) {
+        const modal = document.getElementById('bookingModal');
+        if (!modal) return;
+        document.getElementById('bookingFormWrap').classList.remove('hidden');
+        document.getElementById('bookingSuccess').classList.add('hidden');
+
+        const badge = document.getElementById('quotePrefillBadge');
+        if (prefill) {
+          document.getElementById('bType').value = prefill.type;
+          document.getElementById('bGuests').value = prefill.guests;
+          badge.innerHTML = `Attached Package Estimate: <strong class="accent-text">${prefill.estimate}</strong> • ${prefill.type} (${prefill.guests} guests)`;
+          badge.classList.remove('hidden');
+        } else {
+          badge.classList.add('hidden');
+        }
+
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeBookingModal() {
+        const modal = document.getElementById('bookingModal');
+        if (!modal) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        // Scroll buttons
+        document.querySelectorAll('[data-scroll]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const target = document.getElementById(btn.dataset.scroll);
+            if (target) target.scrollIntoView({ behavior: 'smooth' });
+          });
+        });
+
+        // Vibe switcher buttons
+        document.querySelectorAll('.vibe-btn').forEach((btn) => {
+          btn.addEventListener('click', () => applyVibe(btn.dataset.vibe, true));
+        });
+
+        // Floor plan zones (direct + delegation)
+        const floorplanGrid = document.getElementById('floorplanGrid');
+        if (floorplanGrid) {
+          floorplanGrid.addEventListener('click', (e) => {
+            const btn = e.target.closest('.zone-btn');
+            if (btn) selectZone(btn.dataset.zone, true);
+          });
+        }
+        document.querySelectorAll('.zone-btn').forEach((btn) => {
+          btn.addEventListener('click', () => selectZone(btn.dataset.zone, true));
+        });
+
+        // Estimator controls
+        document.querySelectorAll('.etype-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            calcState.type = btn.dataset.type;
+            calcState.base = Number(btn.dataset.base) || 3500;
+            document.querySelectorAll('.etype-btn').forEach((b) => {
+              const active = b === btn;
+              b.classList.toggle('accent-border', active);
+              b.classList.toggle('bg-white/10', active);
+              b.classList.toggle('text-white', active);
+              b.classList.toggle('border-white/10', !active);
+              b.classList.toggle('bg-white/[0.03]', !active);
+              b.classList.toggle('text-zinc-300', !active);
+            });
+            updateEstimator();
+            showToast(`Event: ${calcState.type} • ${formatILS(calcState.total)}`);
+          });
+        });
+
+        document.querySelectorAll('.day-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            calcState.day = btn.dataset.day;
+            calcState.mult = Number(btn.dataset.mult) || 1;
+            document.querySelectorAll('.day-btn').forEach((b) => {
+              const active = b === btn;
+              b.classList.toggle('accent-border', active);
+              b.classList.toggle('bg-white/10', active);
+              b.classList.toggle('text-white', active);
+              b.classList.toggle('border-white/10', !active);
+              b.classList.toggle('bg-white/[0.03]', !active);
+              b.classList.toggle('text-zinc-300', !active);
+            });
+            updateEstimator();
+            showToast(`${calcState.day === 'weekend' ? 'Weekend (+30%)' : 'Weekday'} selected`);
+          });
+        });
+
+        const slider = document.getElementById('guestSlider');
+        if (slider) {
+          slider.addEventListener('input', (e) => setGuestCount(e.target.value, false));
+          slider.addEventListener('change', (e) => setGuestCount(e.target.value, true));
+        }
+
+        const minusBtn = document.getElementById('guestMinusBtn');
+        const plusBtn = document.getElementById('guestPlusBtn');
+        if (minusBtn) minusBtn.addEventListener('click', () => setGuestCount(calcState.guests - 5, true));
+        if (plusBtn) plusBtn.addEventListener('click', () => setGuestCount(calcState.guests + 5, true));
+
+        document.querySelectorAll('.addon-check').forEach((chk) => {
+          chk.addEventListener('change', () => {
+            updateEstimator();
+            showToast(`${chk.checked ? 'Added' : 'Removed'}: ${chk.dataset.name}`);
+          });
+        });
+
+        const lockQuoteBtn = document.getElementById('lockQuoteBtn');
+        if (lockQuoteBtn) {
+          lockQuoteBtn.addEventListener('click', () => {
+            openBookingModal({
+              type: calcState.type,
+              guests: calcState.guests,
+              estimate: formatILS(calcState.total),
+            });
+          });
+        }
+
+        // Menu tabs
+        document.querySelectorAll('.menu-tab').forEach((btn) => {
+          btn.addEventListener('click', () => switchMenuTab(btn.dataset.tab));
+        });
+
+        // Gallery filters & lightbox delegation
+        document.querySelectorAll('.gal-btn').forEach((btn) => {
+          btn.addEventListener('click', () => filterGallery(btn.dataset.filter));
+        });
+        const galleryGrid = document.getElementById('galleryGrid');
+        if (galleryGrid) {
+          galleryGrid.addEventListener('click', (e) => {
+            const card = e.target.closest('.gallery-card');
+            if (card) openLightbox(card.dataset.img, card.dataset.title, card.dataset.label);
+          });
+        }
+
+        // Specs drawer controls
+        document.getElementById('openSpecsBtn')?.addEventListener('click', () => toggleSpecsDrawer(true));
+        document.getElementById('closeSpecsBtn')?.addEventListener('click', () => toggleSpecsDrawer(false));
+        document.getElementById('specsDrawerBackdrop')?.addEventListener('click', () => toggleSpecsDrawer(false));
+
+        // Lightbox controls
+        document.getElementById('closeLightboxBtn')?.addEventListener('click', closeLightbox);
+        document.getElementById('lightboxModal')?.addEventListener('click', (e) => {
+          if (e.target.id === 'lightboxModal') closeLightbox();
+        });
+        document.getElementById('lightboxBookBtn')?.addEventListener('click', () => {
+          closeLightbox();
+          openBookingModal();
+        });
+
+        // Booking modal controls
+        document.getElementById('navBookBtn')?.addEventListener('click', () => openBookingModal());
+        document.getElementById('heroBookBtn')?.addEventListener('click', () => openBookingModal());
+        document.getElementById('zoneBookBtn')?.addEventListener('click', () => openBookingModal());
+        document.getElementById('closeBookingBtn')?.addEventListener('click', closeBookingModal);
+        document.getElementById('backToLoftBtn')?.addEventListener('click', closeBookingModal);
+        document.getElementById('bookingModal')?.addEventListener('click', (e) => {
+          if (e.target.id === 'bookingModal') closeBookingModal();
+        });
+
+        document.getElementById('bookingForm')?.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('bName').value.trim();
+          const phone = document.getElementById('bPhone').value.trim();
+          const type = document.getElementById('bType').value;
+          const guests = document.getElementById('bGuests').value || calcState.guests;
+          const date = document.getElementById('bDate').value || 'Flexible';
+          const estimate = formatILS(calcState.total);
+
+          const msg = encodeURIComponent(
+            `Hi Yafit, I'm interested in booking 2C LOFT (Hakadar 30, Netanya)!\n` +
+            `Name: ${name}\nPhone: ${phone}\nEvent: ${type}\nGuests: ${guests}\nDate: ${date}\nEstimated Package: ${estimate}`
+          );
+          document.getElementById('waDirectLink').href = `https://wa.me/972554541911?text=${msg}`;
+          document.getElementById('confirmName').textContent = name;
+          document.getElementById('bookingFormWrap').classList.add('hidden');
+          document.getElementById('bookingSuccess').classList.remove('hidden');
+        });
+
+        // Global Escape key dismissal
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') {
+            closeBookingModal();
+            closeLightbox();
+            toggleSpecsDrawer(false);
+          }
+        });
+
+        // Initial renders
+        updateEstimator();
+        switchMenuTab('services');
+        filterGallery('all');
+      });
+    })();
+  </script>
+</body>
+</html>
